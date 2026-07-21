@@ -145,6 +145,11 @@
 
 
 ## Conclusion
+Through this project, I explored the 2023 data jobs market using Excel to analyze salary trends, in-demand skills, and regional differences across various data-related roles. Working with a real-world dataset, I used Power Query to clean and transform the data, Power Pivot to build a data model, DAX to create custom measures, and PivotTables and PivotCharts to present the findings in a meaningful way.
+
+The analysis revealed that professionals with specialized skills—particularly Python, SQL, and cloud technologies—tend to earn higher median salaries. It also highlighted how salary levels vary across job roles and regions, providing valuable insights into the current data job market.
+
+This project strengthened my understanding of Excel's advanced data analysis capabilities and gave me practical experience in transforming raw data into actionable insights through data modeling, analysis, and visualization.
 
 
 
